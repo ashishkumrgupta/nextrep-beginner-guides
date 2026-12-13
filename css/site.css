@@ -371,6 +371,38 @@ a:hover {
   margin-top: 2.5rem;
 }
 
+.prose .related {
+  margin: 2.5rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.prose .related h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.prose .related ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.prose .related a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.prose ol {
+  margin: 0 0 1.1rem;
+  padding-left: 1.2rem;
+  color: var(--ink-soft);
+}
+
+.prose ol li + li {
+  margin-top: 0.4rem;
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 2rem clamp(1.25rem, 4vw, 2.5rem) 3rem;
