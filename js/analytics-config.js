@@ -8,4 +8,4 @@
  * Leave empty to ship with analytics off (no network calls).
  * Steps: docs/nextrep-beginner-site-indexing.md § Analytics
  */
-window.NEXTREP_GA_MEASUREMENT_ID = "";
+window.NEXTREP_GA_MEASUREMENT_ID = "G-N4XH3FNXVQ";
